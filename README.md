@@ -23,7 +23,7 @@
 
 - 📫 How to reach me **ishansrivastava14k@gmail.com**
 
-- 📄 Connect www.linkedin.com/in/ishan-srivastava-35790a223
+
 
 - ⚡ **I am an Entrepreneur by nature **
 
