@@ -86,33 +86,6 @@ I'm fascinated by how technology transforms the world and constantly explore new
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=isHan-8&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ishan's GitHub Stats" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isHan-8&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=isHan-8&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=isHan-8&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
-
-</div>
-
----
 
 ## 🌐 Let's Connect
 
